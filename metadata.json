@@ -1,0 +1,6 @@
+{
+  "name": "Hearthbound",
+  "description": "Claim a campfire, gather supplies across a living wilderness, fight rival adventurers, fortify your territory with automatic walls, place buildings from your workbench, and recruit teammates to adventure or guard home.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
